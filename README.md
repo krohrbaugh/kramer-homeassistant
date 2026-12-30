@@ -1,5 +1,10 @@
 # Kramer Integration
 
+> [!CAUTION]
+> This repository has been archived, and is no longer maintained. See
+> [I-am-Joel/KramerAVhass](https://github.com/I-am-Joel/KramerAVhass) for an
+> alternative Kramer integration.
+
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
 [![License][license-shield]](LICENSE)
@@ -10,11 +15,6 @@
 
 _Home Assistant integration for [Kramer media switches][kramer-integration] via
 TCP._
-
-> [!IMPORTANT]
-> This repository has been archived, and is no longer maintained.
-> See [I-am-Joel/KramerAVhass](https://github.com/I-am-Joel/KramerAVhass)
-> for an alternative Kramer integration.
 
 **This integration will set up the following platforms.**
 
